@@ -461,7 +461,7 @@ Tolong berikan analisis yang mencakup:
 4. Peringatan atau hal yang perlu diperhatikan pembeli/penjual
 """
 
-groq_api_key = st.secrets.get("GEMINI_API_KEY", "")
+groq_api_key = st.secrets.get("GROQ_API_KEY", "")
 
 col_btn, col_model = st.columns([2, 1])
 with col_model:
